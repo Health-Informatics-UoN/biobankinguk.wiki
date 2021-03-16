@@ -10,7 +10,7 @@ The public release will include Test and Production URLs that differ from the cl
 
 The process for acquiring access tokens is changing slightly.
 
-- TODO: /identity is now on the same base URL as the rest of the API
+- TODO: AB#32498 /identity is now on the same base URL as the rest of the API
 - TBC: tokens now expire?
   - if a 401 is received, the client should just about turn adn try to get a new token with its credentials
 - TBC: How to get credentials?
