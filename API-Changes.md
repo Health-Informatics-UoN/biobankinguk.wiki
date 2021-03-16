@@ -33,8 +33,11 @@ The process for acquiring access tokens is changing slightly.
 # Backward Compatibility
 TODO:
 - `StorageTemperature`
-  - we want to accept older `StorageTemperature` values and map them to the newer `StorageTemp` + `PreservationType` values
-  - IMPLEMENTATION: This should be done in the Submissions Processing worker (e.g. `SampleValidationService`)
+  - **Concept**: We want to accept older `StorageTemperature` values and map them to the newer `StorageTemp` + `PreservationType` values
+  - **Implementation**: This should be done in the Submissions Processing worker (e.g. `SampleValidationService`)
+  - **Data**: See AB#32516
+
 - `MaterialType`
-  - we want to accept older MaterialTypes values and map them to the newer `MaterialType` + `PreservationType` values
-  - IMPLEMENTATION: This should be done in the Submissions Processing worker (e.g. `SampleValidationService`)
+  - **Concept**: We want to accept older MaterialTypes values and map them to the newer `MaterialType` + `PreservationType` values
+  - **Implementation**: This should be done in the Submissions Processing worker (e.g. `SampleValidationService`)
+  - **Data**: See AB#32517
