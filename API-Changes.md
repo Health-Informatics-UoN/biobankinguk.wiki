@@ -19,5 +19,9 @@ The process for acquiring access tokens is changing slightly.
 # Submissions Schema
 
 - TODO: [AB#32470] Sample AgeAtDonation values are now expected as an ISO 8601 Duration
+- EXPAND: PreservationType
+  - depends on StorageTemperature
+- EXPAND: ExtractionProcedure
+  - depends on MaterialType
 
 # Other process changes
