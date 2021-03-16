@@ -25,3 +25,7 @@ The process for acquiring access tokens is changing slightly.
   - depends on MaterialType
 
 # Other process changes
+
+# Reference Data values
+
+- EXPAND: Ontology Terms
