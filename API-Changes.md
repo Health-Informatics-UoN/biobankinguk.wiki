@@ -1,0 +1,21 @@
+This document is a work in progress for describing the API changes to the Submissions Service between the initial closed preview up to the initial public release.
+
+# Environment URLs
+
+The public release will include Test and Production URLs that differ from the closed preview environments.
+
+- TBC
+
+# Auth process
+
+The process for acquiring access tokens is changing slightly.
+
+- TODO: /identity is now on the same base URL as the rest of the API
+- TBC: tokens now expire?
+  - if a 401 is received, the client should just about turn adn try to get a new token with its credentials
+- TBC: How to get credentials?
+  - Directory UI work is under consideration to achieve this.
+
+# Submissions Schema
+
+# Other process changes
