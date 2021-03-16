@@ -28,7 +28,28 @@ The process for acquiring access tokens is changing slightly.
 
 # Reference Data values
 
-- EXPAND: Ontology Terms
+## OntologyTerms
+Additional OntolgoyTerms have been introduced
+
+| Id               | Value                                                     |
+|------------------|-----------------------------------------------------------|
+| 201618014        | Benign neoplasm of oesophagus                             |
+| 342581000000000  | Retinal pigment epithelial dystrophy                      |
+| 72781000000000   | Arthrofibrosis                                            |
+| 20191016         | Gestational diabetes mellitus                             |
+| 40121000000000   | Retinal dystrophy due to systemic disorder                |
+| 156370009        | Psoriatic arthritis (disorder)                            |
+| 737540008        | Trisomy 13 (morphologic abnormality)                      |
+| 1240750000000000 | COVID-19                                                  |
+| 35531000000000   | Dystrophy of sensory retina                               |
+| 482550013        | Malignant tumour of lingual tonsil                        |
+| 482603012        | Malignant tumour of oesophagus                            |
+| 203082005        | Fibromyalgia (disorder)                                   |
+| 201640017        | Carcinoma in situ of oesophagus                           |
+| 384321000000000  | Preterm infant status (observable entity)                 |
+| 768473009        | Purine rich element binding protein A syndrome (disorder) |
+| 725894000        | Influenza virus (organism)                                |
+
 
 # Backward Compatibility
 TODO:
