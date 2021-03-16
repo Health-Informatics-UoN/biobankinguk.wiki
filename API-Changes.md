@@ -18,4 +18,6 @@ The process for acquiring access tokens is changing slightly.
 
 # Submissions Schema
 
+- TODO: [AB#32470] Sample AgeAtDonation values are now expected as an ISO 8601 Duration
+
 # Other process changes
