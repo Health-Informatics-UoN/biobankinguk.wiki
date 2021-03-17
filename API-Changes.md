@@ -41,6 +41,8 @@ The process for acquiring access tokens is changing slightly.
 # Other process changes
 
 # Reference Data values
+Most of the reference data changes were introduced in [#149](https://github.com/biobankinguk/biobankinguk/pull/149)
+
 ## MaterialTypes
 The following new MaterialTypes have been introduced
 
