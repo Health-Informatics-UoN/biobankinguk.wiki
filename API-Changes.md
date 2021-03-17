@@ -1,5 +1,19 @@
 This document is a work in progress for describing the API changes to the Submissions Service between the initial closed preview up to the initial public release.
 
+#### Contents
+* [Environment URLs](#environment-urls)
+* [Auth process](#auth-process)
+* [Submissions Schema](#submissions-schema)
+* [Other process changes](#other-process-changes)
+* [Reference Data values](#reference-data-values)
+  * [MaterialTypes](#materialtypes)
+  * [OntologyTerms](#ontologyterms)
+  * [StorageTemperatures](#storage-temperature)
+  * `new` [PreservationTypes](#preservationtype)
+  * `new` [ExtractionProcedures](#extractionprocedure)
+* [Backwards Compatiblity](#backward-compatibility)
+
+
 # Environment URLs
 
 The public release will include Test and Production URLs that differ from the closed preview environments.
@@ -120,6 +134,22 @@ The following StorageTemperatures have been renamed
 | 1  | RT (Room Temperature) | RT                           |
 | 5  | LN (Liquid Nitrogen)  | Liquid nitrogen liquid phase |
 
+## PreservationType
+A new type, `PreservationType` has been introduced to describe the way some samples have been preserved.
+
+| Id | Value      | Applicable Storage Temperature |
+|----|------------|--------------------------------|
+| 1  | Paraffin   | RT                             |
+| 2  | Resin (EM) | RT                             |
+| 3  | Resin (LM) | RT                             |
+
+## ExtractionProcedure
+A new type, `ExtractionProcedure` has been introduced to describe how some samples have been obtained.
+
+| Id | Value    | Applicable MaterialType |
+|----|----------|-------------------------|
+| 1  | Excision | Tissue specimen         |
+| 2  | Biopsy   | Tissue specimen         |
 
 # Backward Compatibility
 TODO:
