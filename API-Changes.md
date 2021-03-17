@@ -106,6 +106,21 @@ Additional OntolgoyTerms have been introduced
 | 768473009        | Purine rich element binding protein A syndrome (disorder) |
 | 725894000        | Influenza virus (organism)                                |
 
+## Storage Temperature
+The following StorageTemperatures have been introduced
+
+| Id | Value                       |
+|----|-----------------------------|
+| 7  | Liquid nitrogen vapor phase |
+
+The following StorageTemperatures have been renamed
+
+| Id | Old Value             | New Value                    |
+|----|-----------------------|------------------------------|
+| 1  | RT (Room Temperature) | RT                           |
+| 5  | LN (Liquid Nitrogen)  | Liquid nitrogen liquid phase |
+
+
 # Backward Compatibility
 TODO:
 - `StorageTemperature`
