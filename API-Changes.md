@@ -24,9 +24,13 @@ The public release will include Test and Production URLs that differ from the cl
 
 The process for acquiring access tokens is changing slightly.
 
-- TODO: [AB#32498] /identity is now on the same base URL as the rest of the API
-- TBC: tokens now expire?
-  - if a 401 is received, the client should just about turn adn try to get a new token with its credentials
+- [AB#32498] The token issuing endpoint has moved, and tokens now expire:
+  - To request an access token, now go to `/token` on the same base URL as the rest of the API endpoints.
+    - not `/identity` anymore
+    - not at a different base URL anymore
+  - If a `401` is received even when a Bearer Token is provided, the client should hit the `/token` endpoint again with its credentials.
+    - If successful, it should be able to proceed, retrying its previous operation with the new Bearer Token.
+    - If unsuccessful (401 at `/token`), the credentials are no longer valid and new ones will be required.
 - TBC: How to get credentials?
   - Directory UI work is under consideration to achieve this.
 
