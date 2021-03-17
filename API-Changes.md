@@ -27,6 +27,62 @@ The process for acquiring access tokens is changing slightly.
 # Other process changes
 
 # Reference Data values
+## MaterialTypes
+The following new MaterialTypes have been introduced
+
+| Id | Value                     |
+|----|---------------------------|
+| 27 | (Breast) Milk             |
+| 28 | Amniotic Fluid            |
+| 29 | Ascites Fluid             |
+| 30 | Bile                      |
+| 31 | Body Cavity Fluid         |
+| 32 | Bone                      |
+| 33 | Bone marrow aspirate      |
+| 34 | Bone Marrow Plasma        |
+| 35 | Bronchoalveolar lavage    |
+| 36 | Buffy coat                |
+| 37 | Cord blood                |
+| 38 | Dental pulp PLP           |
+| 39 | Entire body organ         |
+| 40 | Fetal tissue              |
+| 41 | Fibroblasts               |
+| 42 | Gas, exhaled (=breath)    |
+| 43 | Gastric Fluid             |
+| 44 | Hair                      |
+| 45 | Menstrual blood           |
+| 46 | Nail                      |
+| 47 | Nasal washing             |
+| 48 | Pericardial Fluid         |
+| 49 | Placenta                  |
+| 50 | Pleural fluid PFL         |
+| 52 | Proteins                  |
+| 53 | Red blood cells           |
+| 54 | Semen                     |
+| 55 | Stem cells and iPS cells  |
+| 56 | Sweat                     |
+| 57 | Teeth                     |
+| 58 | Umbilical cord            |
+| 59 | Urine sediment            |
+| 60 | Vitreous Fluid            |
+
+The following existing MaterialTypes have been renamed
+
+| Id | Old Value              | New Value                                   |
+|----|------------------------|---------------------------------------------|
+| 7  | Pathogen               | Isolated Pathogens                          |
+| 8  | Peripheral blood cells | Peripheral blood mononuclear cells (PBMC)   |
+| 14 | Tissue                 | Tissue specimen                             |
+| 18 | Bone marrow            | Whole bone marrow                           |
+| 20 | Swabs                  | Swab                                        |
+| 21 | Mucus                  | Sputum                                      |
+| 22 | Blood Spots            | Dried whole blood (e.g. Guthrie cards) DWB  |
+
+The following MaterialTypes have been deprecated. A suggested replacement type is provided
+
+| Deprecated Id | Deprecated Value | Replacement Id | Replacement Value |
+|---------------|------------------|----------------|-------------------|
+| 3             | Core biopsy      | 14             | Tissue specimen   |
 
 ## OntologyTerms
 Additional OntolgoyTerms have been introduced
@@ -49,7 +105,6 @@ Additional OntolgoyTerms have been introduced
 | 384321000000000  | Preterm infant status (observable entity)                 |
 | 768473009        | Purine rich element binding protein A syndrome (disorder) |
 | 725894000        | Influenza virus (organism)                                |
-
 
 # Backward Compatibility
 TODO:
