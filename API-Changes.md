@@ -32,7 +32,9 @@ The process for acquiring access tokens is changing slightly.
     - If successful, it should be able to proceed, retrying its previous operation with the new Bearer Token.
     - If unsuccessful (401 at `/token`), the credentials are no longer valid and new ones will be required.
 - TBC: How to get credentials?
-  - Directory UI work is under consideration to achieve this.
+  - [AB#32636] TDCC Development Staff have access to tooling to create credentials and can provide them on request.
+  - Directory UI work is under consideration to achieve this without TDCC team support.
+  
 
 # Submissions Schema
 
