@@ -41,8 +41,30 @@ The process for acquiring access tokens is changing slightly.
 - TODO: [AB#32470] Sample AgeAtDonation values are now expected as an ISO 8601 Duration
 - EXPAND: PreservationType
   - depends on StorageTemperature
-- EXPAND: ExtractionProcedure
-  - depends on MaterialType
+
+**ExtractionProcedure**
+
+An Extraction Procedure can be added to a sample to describe how the sample was obtained. Extraction Procedures are a specific subset of OntologyTerms (which can be found where?). Extraction Procedures only apply to certain Material Types (which ones?), and tagging a sample with the incorrect Material Type and Extraction Procedure pair will result in a validation error.
+
+By default, the applicable Extraction Procedure is referenced by it's OntologyTerm ID.
+
+```jsonc
+"sample": {
+    "materialType": "Tissue specimen",
+    "extractionProcedure": "86273004",
+    "extractionProcedureOntologyField": "Code"  //Assumed By Default
+}
+```
+
+To reference the ExtractionProcedure via its value, use the `Description` OntologyField flag.
+```json
+"sample": {
+    "materialType": "Tissue specimen",
+    "extractionProcedure": "Biopsy (procedure)",
+    "extractionProcedureOntologyField": "Description"
+}
+```
+
 
 # Other process changes
 
