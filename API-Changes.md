@@ -65,6 +65,16 @@ To reference the ExtractionProcedure via its value, use the `Description` Ontolo
 }
 ```
 
+**AgeAtDonation**
+
+An AgeAtDonation value can be added to a sample to describe the age of the individual when the sample was collected. This property will now store the value as an ISO duration string. If the AgeAtDontation value is not added, one will be calculated from the Sample’s YearOfBirth property.  
+
+If an integer is used as the AgeAtDonation value, it will be converted to an ISO duration string with the value being interpreted in years. Otherwise, a valid ISO duration string will need to be passed. The following example represents a value of 5 years and 6 months. 	 
+```json
+"sample": {
+    "ageAtDonation": "P5Y6M"
+}
+```
 
 # Other process changes
 
