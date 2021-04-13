@@ -76,6 +76,13 @@ If an integer is used as the AgeAtDonation value, it will be converted to an ISO
 }
 ```
 
+In order to pass a negative ISO duration, you must prepend a hyphen to the string.  
+```json
+"sample": {
+    "ageAtDonation": "-P5Y6M"
+}
+```
+
 # Other process changes
 
 # Reference Data values
