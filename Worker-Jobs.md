@@ -5,7 +5,7 @@ The `Publication Job` is an aggregator that queries the [Europe PubMed Central A
 
 Due to the volume of articles hosted by EPMC, these articles and their relevant metadata are cached in the working database, so that it can be accessed in real-time by users using the Directory. 
 
-The `Publication Job` is a scheduled job that runs daily (00:00 UTC). Individual organisations are able to opt-out of this feature via the ADAC panel on Directory.
+The `Publication Job` is a scheduled job that runs daily (00:00 UTC). Individual organisations are able to opt-out of this feature via the ADAC panel on the Directory.
 
 ### Configuration
 | Key                       | Value                              | Description                                                              |
