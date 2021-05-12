@@ -1,5 +1,3 @@
-# Worker Jobs
-
 A series of background tasks are processed via the Submissions API as worker jobs. These jobs are defined in the `src/Core/Jobs` project folder.
 
 ## Publications Job
