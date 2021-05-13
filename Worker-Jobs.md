@@ -6,16 +6,16 @@ The `Analytics Job` generates reports using Google Analytics Data that is associ
 By default, the reports are generated quarterly.
 
 ### Google Analytics Authentication
-For authentication with Google Analytics, a key file (JSON) is necessary in order to work with OAuth2. More details on that here: https://developers.google.com/analytics/devguides/reporting/core/v4/authorization
+For authentication with the Google Analytics Reporting API, a Service Account key file (JSON) is necessary in order to work with OAuth2.
+
+More details on that here: https://developers.google.com/analytics/devguides/reporting/core/v4/authorization
 
 ### Configuration
 | Key                | Value                              | Description                                                                |
 |--------------------|------------------------------------|----------------------------------------------------------------------------|
-| `Analytics:ApiKey` | `JSON` | Json object in Google Analytics key file, see above  |
-| `Analytics:ViewId` | `int` | ID of the Google Analytics view |
+| `Analytics:GoogleAnalyticsReportingKey` | `JSON` | Json object in Google Analytics Reporting key file, see above  |
+| `Analytics:GoogleAnalyticsViewId` | `int` | ID of the Google Analytics view |
 | `Analytics:StartDate` | `"yyyy-MM-dd"` |  Start date of the timeframe to download Google Analytics data (default: `2016-01-01`) |
-| `Analytics:MetricThreshold` | `int` | Number of biobanks to include in the ranking for biobank reports (default: `10`)
-| `Analytics:EventThreshold`  | `int` | Maximum number of event groups that cann originated from the same location per day (default: `30`) |
 
 ## Publications Job
 The `Publication Job` is an aggregator that queries the [Europe PubMed Central API](https://europepmc.org/RestfulWebService) to find potential articles associated with organisations that are registered on the Directory. 
