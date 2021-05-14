@@ -1,5 +1,8 @@
 A series of background tasks are processed via the Submissions API as worker jobs. These jobs are defined in the `src/Core/Jobs` project folder.
 
+## Aggregator Job
+The `Aggregator Job` ingests committed Samples from the Submission API and generates Collections and SampleSets on the Directory. Samples flagged for deletion are also deleted and the changes propagated to the relevant Collections. The Aggregator job runs daily (00:00 UTC) and has no configuration variables.
+
 ## Analytics Job
 The `Analytics Job` generates reports using Google Analytics Data that is associated with a Directory instance. Reports can be ran for the entirety of the Directory, or for each registered organisation.
 
