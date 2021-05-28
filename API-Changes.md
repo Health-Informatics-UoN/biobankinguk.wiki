@@ -45,9 +45,7 @@ The following endpoints now return new or different HTTP response codes
 
 # Submissions Schema
 
-- TODO: [AB#32470] Sample AgeAtDonation values are now expected as an ISO 8601 Duration
-- EXPAND: PreservationType
-  - depends on StorageTemperature
+- EXPAND: PreservationType - depends on StorageTemperature
 
 **ExtractionProcedure**
 
