@@ -35,6 +35,13 @@ The process for acquiring access tokens is changing slightly.
   - [AB#32636] TDCC Development Staff have access to tooling to create credentials and can provide them on request.
   - Directory UI work is under consideration to achieve this without TDCC team support.
   
+# HTTP Response Codes
+The following endpoints now return new or different HTTP response codes
+
+| Endpoint | Old Code | New Code | Notes |
+|----------|----------|----------|-------|
+|`/commit` | `204 No Content` | `202 Accepted` | On successful commit request |
+
 
 # Submissions Schema
 
