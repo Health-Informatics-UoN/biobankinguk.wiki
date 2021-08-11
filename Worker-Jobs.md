@@ -3,7 +3,7 @@ A series of background tasks are processed via the Submissions API as worker job
 ## Aggregator Job
 The `Aggregator Job` ingests committed Samples from the Submission API and generates Collections and SampleSets on the Directory. Samples flagged for deletion are also deleted and the changes propagated to the relevant Collections. The Aggregator job runs daily (00:00 UTC).
 
-The Aggregator must be configured, such that it can aggregate samples into samples correctly. A standard configuration consists of
+The Aggregator must be configured, such that it can aggregate samples into collections correctly. A standard configuration consists of
 
 | Key                                        | Value  | Description                                                                |
 |--------------------------------------------|--------|----------------------------------------------------------------------------|
