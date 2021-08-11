@@ -1,7 +1,41 @@
 A series of background tasks are processed via the Submissions API as worker jobs. These jobs are defined in the `src/Core/Jobs` project folder.
 
 ## Aggregator Job
-The `Aggregator Job` ingests committed Samples from the Submission API and generates Collections and SampleSets on the Directory. Samples flagged for deletion are also deleted and the changes propagated to the relevant Collections. The Aggregator job runs daily (00:00 UTC) and has no configuration variables.
+The `Aggregator Job` ingests committed Samples from the Submission API and generates Collections and SampleSets on the Directory. Samples flagged for deletion are also deleted and the changes propagated to the relevant Collections. The Aggregator job runs daily (00:00 UTC).
+
+The Aggregator must be configured, such that it can aggregate samples into samples correctly. A standard configuration consists of
+
+| Key                                        | Value  | Description                                                                |
+|--------------------------------------------|--------|----------------------------------------------------------------------------|
+| `Aggregator:NonExtractedOntologyTerm`      |`string`| The default `OntologyTermId` to aggregate non-extracted samples under.     |
+| `Aggregator:MacroscopicAssessmentMappings` |`array` | An array of mappings between `ContentMethod`, `ContentId` => `MacroscopicAssessment`|
+
+Both `NonExtractedOntologyTerm` and `MacroscopicAssessmentMappings` are required configuration options; with `MacroscopicAssessmentMappings` requiring at least one default mapping.
+
+A default mapping is one where the (`ContentMethod`,`ContentId`) are both absent, and therefore applies to all samples. More specific mappings can be included, with strict matching to (`ContentMethod`,`ContentId`) and relaxed matching to just `ContentMethod`.
+
+Mapping priority occurs with strictest matching first.
+```jsonc
+// Strictest Mapping - First priority
+{
+  "ContentMethod": "Microscopic Assessment", // SampleContentMethod Of Sample
+  "ContentId": "23875004",                   // SampleContentId Of Sample (OntologyTermId)
+  "MacroscopicAssessment": "Non-Affected"    // MacroscopicAssessment to map to
+},
+// Midpoint - Will match with `ContentMethod` if no higher mapping rules apply
+{
+  "ContentMethod": "Macroscopic Assessment",
+  "ContentId": "",
+  "MacroscopicAssessment": "Affected"
+},
+// Default Mapping - Lowest priority
+{
+  "ContentMethod": "",
+  "ContentId": "",
+  "MacroscopicAssessment": "Not Applicable"
+}
+```
+In the case of misconfigured mappings. The Aggregator will fail to run, logging the error to the Hangfire dashboard.
 
 ## Analytics Job
 The `Analytics Job` fetches data for later report generation using Google Analytics Data that is associated with a Directory instance. Reports can be ran for the entirety of the Directory, or for each registered organisation.
